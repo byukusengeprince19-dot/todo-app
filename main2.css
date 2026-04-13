@@ -1,0 +1,103 @@
+ body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+ }
+
+
+ .container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+ h1 {
+    margin-bottom:  20px;
+ } 
+
+
+
+ .input-area {
+    
+    display:flex;
+    gap: 10px;
+
+ }
+
+ input {
+    flex:1;
+    padding:10px;
+
+ }
+
+ button {
+  padding: 10px;
+ background: #066AC2;
+ Color: white;
+ border:none;
+ cursor:pointer;
+
+ }
+
+ li {
+    list-style: none; 
+     margin-top: 10px;
+  padding: 10px;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+
+
+
+ }
+
+ /* Smooth add animation */
+li {
+  list-style: none;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  animation: fadeIn 0.3s ease;
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade out */
+.fade-out {
+  animation: fadeOut 0.3s ease forwards;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+}
+
+ 
